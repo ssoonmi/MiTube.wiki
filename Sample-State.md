@@ -40,9 +40,6 @@
         id: 1,
         url: "https://www.youtube.com/watch?v=xZLFVV2qxQQ",
         channelId: 1,
-        commentIds: [],
-        numLikes: 3,
-        numDislikes: 0,
         title: "Worlds Finals 2018 Fnatic vs. IG Game 1",
         description: "Beating all the rest",
         numViews: 11
@@ -62,9 +59,6 @@
         id: 1,
         url: "https://www.youtube.com/watch?v=7XexqRIbtLU",
         channelId: 2,
-        commentIds: [],
-        numLikes: 10,
-        numDislikes: 2,
         title: "Worlds Finals 2018 Fnatic vs. IG Game 3",
         description: "The first uninstallment of Caps",
         numViews: 12
