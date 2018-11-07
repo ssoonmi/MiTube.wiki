@@ -6,18 +6,23 @@ MiTube, a YouTube clone, is a video sharing application that allows users to pub
    * Users can sign up, sign in, log out
    * Users can use a demo login to try the site
    * Users can't use certain features without logging in (uploading videos & likes/comments)
-### 3. Upload videos
-   * Users can upload videos on their channel which can be viewed by other users.
-### 4. Like/Comment on Videos
-   * Users can like and comment on any video and see other comments that people have posted.
-### 5. Subscribe to Channels
-   * Users can subscribe to other users' channel to get a notification when the channel has a new video uploaded.
+### 3. Video Upload and Playback
+   * Users can upload videos on their channel.
+   * Users can see any videos uploaded by other users.
+### 4. Likes/Dislikes on Videos
+   * Users can like or dislike any video.
+   * Users can see total number of likes on a video.
+### 5. Comments on Videos
+   * Users can comment on any video.
+   * Users can see other comments that people have posted.
 ### 6. Search
    * Users can search for videos and other channels by the video and channel titles or tags.
 ### 7. Production README
 
 ---
 ## Bonus Features
+* Subscribe to Channels: Users can subscribe to other users' channel to get a notification when the channel has a new video uploaded.
+
 * Like/Comment on Comments: Other users can like and comment on other comments.
 
 * Recent Likes: Users can see their recently liked videos
