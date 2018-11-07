@@ -15,7 +15,8 @@
         viewedVideoIds: [1, 2, 3],
         likedVideoIds: [2],
         likedCommentIds: [1, 3],
-        authoredCommentIds: [2]
+        authoredCommentIds: [2],
+        createdAt: "2018-10-20T01:30:10+5:45"
       }
     }
     channels: {
@@ -25,7 +26,8 @@
         authorId: 25,
         videoIds: [1,2]
         numSubscribers: 5
-        numViews: 10
+        numViews: 10,
+        createdAt: "2018-10-21T12:45:00+5:45"
       },
       2: {
         id: 2,
@@ -53,7 +55,8 @@
         numDislikes: 1,
         title: "Worlds Finals 2018 Fnatic vs. IG Game 2",
         description: "When your all isn't enough",
-        numViews: 4
+        numViews: 4,
+        createdAt: "2018-10-22T15:06:03+5:45"
       },
       3: {
         id: 1,
@@ -71,7 +74,8 @@
         videoId: 2,
         authorId: 11,
         numLikes: 2,
-        numDislikes: 0
+        numDislikes: 0,
+        createdAt: "2018-10-23T15:06:03+5:45"
       },
       2: {
         id: 2,
@@ -79,7 +83,8 @@
         videoId: 2,
         authorId: 25,
         numLikes: 3,
-        numDislikes: 1
+        numDislikes: 1,
+        createdAt: "2018-10-24T15:06:03+5:45"
       },
       3: {
         id: 3,
@@ -87,7 +92,8 @@
         videoId: 2,
         authorId: 11,
         numLikes: 1,
-        numDislikes: 0
+        numDislikes: 0,
+        createdAt: "2018-10-25T15:06:03+5:45"
       }
     },
     
