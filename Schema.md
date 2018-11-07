@@ -1,12 +1,13 @@
 # Database Schema
 ## Tables
 * [users](https://github.com/ssoonmi/MiTube/wiki/Schema#users)
-* [channels](https://github.com/ssoonmi/MiTube/wiki/Schema#channels)
 * [videos](https://github.com/ssoonmi/MiTube/wiki/Schema#videos)
-* [views](https://github.com/ssoonmi/MiTube/wiki/Schema#views)
-* [subscriptions](https://github.com/ssoonmi/MiTube/wiki/Schema#subscriptions)
 * [comments](https://github.com/ssoonmi/MiTube/wiki/Schema#comments)
 * [likes](https://github.com/ssoonmi/MiTube/wiki/Schema#likes)
+### Bonus Tables
+* [channels](https://github.com/ssoonmi/MiTube/wiki/Schema#channels)
+* [subscriptions](https://github.com/ssoonmi/MiTube/wiki/Schema#subscriptions)
+* [views](https://github.com/ssoonmi/MiTube/wiki/Schema#views)
 
 ## `users`
 | column name | data type | details |
@@ -21,18 +22,6 @@
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
-## `channels`
-| column name | data type | details |
-|-------------|-----------|---------|
-|`id`|integer|not null, primary key|
-|`name`|string|not null, indexed, unique|
-|`description`|text|not null|
-|`user_id`|integer|not null, indexed, foreign key|
-|`created_at`|datetime|not null|
-|`updated_at`|datetime|not null|
-* `user_id` references `users`
-* index on `name, unique: true`
-* index on `user_id`
 ## `videos`
 | column name | data type | details |
 |-------------|-----------|---------|
@@ -45,31 +34,6 @@
 * `channel_id` references `channels`
 * index on `url`
 * index on `channel_id`
-## `views`
-| column name | data type | details |
-|-------------|-----------|---------|
-|`id`|integer|not null, primary key|
-|`video_id`|integer|not null, indexed, foreign key|
-|`user_id`|integer|not null, indexed, foreign key|
-|`created_at`|datetime|not null|
-|`updated_at`|datetime|not null|
-* `video_id` references `videos`
-* `user_id` references `users`
-* index on `video_id`
-* index on `user_id`
-## `subscriptions`
-| column name | data type | details |
-|-------------|-----------|---------|
-|`id`|integer|not null, primary key|
-|`user_id`|integer|not null, indexed, foreign key|
-|`channel_id`|integer|not null, indexed, foreign key|
-|`created_at`|datetime|not null|
-|`updated_at`|datetime|not null|
-* `channel_id` references `channels`
-* `user_id` references `users`
-* index on `[user_id, channel_id], unique: true`
-* index on `channel_id`
-* index on `user_id`
 ## `comments`
 | column name | data type | details |
 |-------------|-----------|---------|
@@ -96,3 +60,42 @@
 * `likeable_type` and `likeable_id` references polymorphic association
 * index on `user_id`
 * index on `[likeable_type, likeable_id, user_id], unique: true`
+
+# Bonus Tables
+## `channels`
+| column name | data type | details |
+|-------------|-----------|---------|
+|`id`|integer|not null, primary key|
+|`name`|string|not null, indexed, unique|
+|`description`|text|not null|
+|`user_id`|integer|not null, indexed, foreign key|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+* `user_id` references `users`
+* index on `name, unique: true`
+* index on `user_id`
+## `subscriptions`
+| column name | data type | details |
+|-------------|-----------|---------|
+|`id`|integer|not null, primary key|
+|`user_id`|integer|not null, indexed, foreign key|
+|`channel_id`|integer|not null, indexed, foreign key|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+* `channel_id` references `channels`
+* `user_id` references `users`
+* index on `[user_id, channel_id], unique: true`
+* index on `channel_id`
+* index on `user_id`
+## `views`
+| column name | data type | details |
+|-------------|-----------|---------|
+|`id`|integer|not null, primary key|
+|`video_id`|integer|not null, indexed, foreign key|
+|`user_id`|integer|not null, indexed, foreign key|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+* `video_id` references `videos`
+* `user_id` references `users`
+* index on `video_id`
+* index on `user_id`
