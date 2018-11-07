@@ -4,17 +4,18 @@
     users: {
       11: {
         id: 11,
-        username: "miss_fortune"
+        username: "miss_fortune",
+        authoredCommentIds: [1, 3]
       },
       25: {
         id: 25,
         username: "jinx",
-        ownedChannels: [1],
-        subscribedChannels: [2],
-        viewedVideos: [1, 2, 3],
-        likedVideos: [2],
-        likedComments: [1, 3],
-        authoredComments: [2]
+        ownedChannelIds: [1],
+        subscribedChannelIds: [2],
+        viewedVideoIds: [1, 2, 3],
+        likedVideoIds: [2],
+        likedCommentIds: [1, 3],
+        authoredCommentIds: [2]
       }
     }
     channels: {
@@ -42,6 +43,7 @@
         commentIds: [],
         numLikes: 3,
         numDislikes: 0,
+        title: "Worlds Finals 2018 Fnatic vs. IG Game 1",
         description: "Beating all the rest",
         numViews: 11
       },
@@ -52,6 +54,7 @@
         commentIds: [1,2,3],
         numLikes: 2,
         numDislikes: 1,
+        title: "Worlds Finals 2018 Fnatic vs. IG Game 2",
         description: "When your all isn't enough",
         numViews: 4
       },
@@ -62,6 +65,7 @@
         commentIds: [],
         numLikes: 10,
         numDislikes: 2,
+        title: "Worlds Finals 2018 Fnatic vs. IG Game 3",
         description: "The first uninstallment of Caps",
         numViews: 12
       }
