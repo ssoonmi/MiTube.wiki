@@ -1,11 +1,11 @@
 # Database Schema
 ## Tables
 * [users](https://github.com/ssoonmi/MiTube/wiki/Schema#users)
+* [channels](https://github.com/ssoonmi/MiTube/wiki/Schema#channels)
 * [videos](https://github.com/ssoonmi/MiTube/wiki/Schema#videos)
 * [comments](https://github.com/ssoonmi/MiTube/wiki/Schema#comments)
 * [likes](https://github.com/ssoonmi/MiTube/wiki/Schema#likes)
 ### Bonus Tables
-* [channels](https://github.com/ssoonmi/MiTube/wiki/Schema#channels)
 * [subscriptions](https://github.com/ssoonmi/MiTube/wiki/Schema#subscriptions)
 * [views](https://github.com/ssoonmi/MiTube/wiki/Schema#views)
 
@@ -22,6 +22,18 @@
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
+## `channels`
+| column name | data type | details |
+|-------------|-----------|---------|
+|`id`|integer|not null, primary key|
+|`name`|string|not null, indexed, unique|
+|`description`|text|not null|
+|`user_id`|integer|not null, indexed, foreign key|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+* `user_id` references `users`
+* index on `name, unique: true`
+* index on `user_id`
 ## `videos`
 | column name | data type | details |
 |-------------|-----------|---------|
@@ -62,18 +74,6 @@
 * index on `[likeable_type, likeable_id, user_id], unique: true`
 
 # Bonus Tables
-## `channels`
-| column name | data type | details |
-|-------------|-----------|---------|
-|`id`|integer|not null, primary key|
-|`name`|string|not null, indexed, unique|
-|`description`|text|not null|
-|`user_id`|integer|not null, indexed, foreign key|
-|`created_at`|datetime|not null|
-|`updated_at`|datetime|not null|
-* `user_id` references `users`
-* index on `name, unique: true`
-* index on `user_id`
 ## `subscriptions`
 | column name | data type | details |
 |-------------|-----------|---------|
