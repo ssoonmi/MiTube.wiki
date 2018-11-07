@@ -1,7 +1,6 @@
 Welcome to the MiTube wiki!
 
 # MiTube Design Docs
-***
 [MiTube Live](mitube.herokuapp.com)
 * [MVP List](https://github.com/ssoonmi/MiTube/wiki)
 * [Schema](https://github.com/ssoonmi/MiTube/wiki)
