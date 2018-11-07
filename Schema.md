@@ -86,6 +86,7 @@
 | column name | data type | details |
 |-------------|-----------|---------|
 |`id`|integer|not null, primary key|
+|`positive`|boolean|not null|
 |`user_id`|integer|not null, indexed, foreign key|
 |`likeable_type`|string|not null, indexed|
 |`likeable_id`|integer|not null, indexed, foreign key|
