@@ -1,5 +1,5 @@
 # Database Schema
 ## Tables
-[users](users)
+* [users](https://github.com/ssoonmi/MiTube/wiki/Schema#users)
 
-## `users`
+## users
