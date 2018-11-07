@@ -3,6 +3,7 @@
 * [users](https://github.com/ssoonmi/MiTube/wiki/Schema#users)
 * [channels](https://github.com/ssoonmi/MiTube/wiki/Schema#channels)
 * [videos](https://github.com/ssoonmi/MiTube/wiki/Schema#videos)
+* [views](https://github.com/ssoonmi/MiTube/wiki/Schema#views)
 * [subscriptions](https://github.com/ssoonmi/MiTube/wiki/Schema#subscriptions)
 * [comments](https://github.com/ssoonmi/MiTube/wiki/Schema#comments)
 * [likes](https://github.com/ssoonmi/MiTube/wiki/Schema#likes)
@@ -25,6 +26,7 @@
 |-------------|-----------|---------|
 |`id`|integer|not null, primary key|
 |`name`|string|not null, indexed, unique|
+|`description`|text|not null|
 |`user_id`|integer|not null, indexed, foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
@@ -36,12 +38,25 @@
 |-------------|-----------|---------|
 |`id`|integer|not null, primary key|
 |`url`|string|indexed|
+|`description`|text|not null|
 |`channel_id`|integer|not null, indexed, foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 * `channel_id` references `channels`
 * index on `url`
 * index on `channel_id`
+## `views`
+| column name | data type | details |
+|-------------|-----------|---------|
+|`id`|integer|not null, primary key|
+|`video_id`|integer|not null, indexed, foreign key|
+|`user_id`|integer|not null, indexed, foreign key|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+* `video_id` references `videos`
+* `user_id` references `users`
+* index on `video_id`
+* index on `user_id`
 ## `subscriptions`
 | column name | data type | details |
 |-------------|-----------|---------|
