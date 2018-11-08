@@ -9,13 +9,13 @@ Our components are organized as follows:
 ### Routes
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 * #### `/`
-   * `Splash`
+   * `HomeComponent`
+   * `VideoIndex`
+      * `VideoIndexItem`
 * #### `/signup`
    * `SessionForm`
 * #### `/login`
    * `SessionForm`
-* #### `/dashboard`
-   * `UserPageComponent`
 * #### `/users/:userId`
    * `UserShowComponent`
    * `ChannelIndex`
