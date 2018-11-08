@@ -1,12 +1,12 @@
-# Frontend Components and Routes
-## Components
+# Frontend Routes and Components
+### Root Components
 Our components are organized as follows:
 * `Root`
    * `App`
       * `NavBar`
       * (main component goes here)
       * `Footer`
-## Routes
+### Routes
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 * #### `/`
    * `Splash`
