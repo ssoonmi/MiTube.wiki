@@ -38,13 +38,14 @@
 | column name | data type | details |
 |-------------|-----------|---------|
 |`id`|integer|not null, primary key|
-|`url`|string|indexed|
+|`title`|string|not null|
 |`description`|text|not null|
+|`url`|string|indexed, unique|
 |`channel_id`|integer|not null, indexed, foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 * `channel_id` references `channels`
-* index on `url`
+* index on `url, unique: true`
 * index on `channel_id`
 ## `comments`
 | column name | data type | details |
