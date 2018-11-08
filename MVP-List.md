@@ -1,22 +1,33 @@
 # MVP List
 MiTube, a YouTube clone, is a video sharing application that allows users to publicly share videos on their channel that can be viewed, liked, and commented on by other users.
 
-### 1. Hosting on Heroku
+### 1. Hosting on Heroku 
+* #### EXPECTED FINISH DATE: TUES NOV 13 2018 - 0 DAYS
 ### 2. New account creation, login, and guest/demo login 
-   * Users can sign up, sign in, log out
-   * Users can use a demo login to try the site
-   * Users can't use certain features without logging in (uploading videos & likes/comments)
-### 3. Video Upload and Playback
-   * Users can upload videos on their channel.
-   * Users can see any videos uploaded by other users.
-### 4. Likes/Dislikes on Videos
-   * Users can like or dislike any video.
-   * Users can see total number of likes on a video.
-### 5. Comments on Videos
-   * Users can comment on any video.
-   * Users can see other comments that people have posted.
-### 6. Search
-   * Users can search for videos and other channels by the video and channel titles or tags.
+* #### EXPECTED FINISH DATE: WED NOV 14 2018 - 1 DAY
+* Users can sign up, sign in, log out
+* Users can use a demo login to try the site
+* Users can't use certain features without logging in (creating channels & uploading videos & likes/comments)
+* Users can view videos and comments without logging in
+### 3. Video Upload and Playback 
+* #### EXPECTED FINISH DATE: FRI NOV 16 2018 - 2 DAYS
+* Users have a channel.
+* Users can upload videos on their channel.
+* Users can see any videos uploaded by other users.
+* Users can play any videos.
+### 4. Likes/Dislikes on Videos 
+* #### EXPECTED FINISH DATE: SAT NOV 17 2018 - 1 DAY
+* A user can like or dislike any video only once.
+* Users can see total number of likes/dislikes on a video.
+### 5. Comments on Videos 
+* #### EXPECTED FINISH DATE: SUN NOV 18 2018 - 1 DAY
+* Users can comment on any video.
+* Users can see other comments that people have posted.
+### 6. Search 
+* #### EXPECTED FINISH DATE: TUES NOV 20 2018 - 2 DAYS
+* Users can search for videos and other channels 
+* Channels can be searched by title or tags.
+* Videos can be searched by title or tags.
 ### 7. Production README
 
 ---
