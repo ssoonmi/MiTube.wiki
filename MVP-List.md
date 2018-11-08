@@ -32,3 +32,15 @@ MiTube, a YouTube clone, is a video sharing application that allows users to pub
 * Recommended List: Users' dashboards have recommended videos based on their subscriptions and their watch history.
 
 * Video Playlists: Users can create video playlists which other users can see. (Another bonus: video playlist will automatically play the next video in queue.)
+
+* Pin Comments: One video comment can be pinned by the user who owns the channel that the video is on. The comment will show at the top of the list of comments for that video show page.
+
+* Timestamps: Users can include video timestamps in video descriptions and comments that will play the video at the specified time if clicked.
+
+* New Video Notifications: Users can decide whether or not to get notifications about new videos from a subscribed channel.
+
+* Replies: Users can reply to a comment. Replies can be liked/disliked.
+
+* New Comment Notifications: Users can receive notifications when another user replies to their comment.
+
+* Categories: Videos can belong to a category, and users can search videos related to a category.
