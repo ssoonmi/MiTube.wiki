@@ -5,9 +5,13 @@
 * [videos](https://github.com/ssoonmi/MiTube/wiki/Schema#videos)
 * [comments](https://github.com/ssoonmi/MiTube/wiki/Schema#comments)
 * [likes](https://github.com/ssoonmi/MiTube/wiki/Schema#likes)
+* [tags](https://github.com/ssoonmi/MiTube/wiki/Schema#tags)
+* [taggings](https://github.com/ssoonmi/MiTube/wiki/Schema#taggings)
 ### Bonus Tables
 * [subscriptions](https://github.com/ssoonmi/MiTube/wiki/Schema#subscriptions)
 * [views](https://github.com/ssoonmi/MiTube/wiki/Schema#views)
+* [categories](https://github.com/ssoonmi/MiTube/wiki/Schema#categories)
+* [category_tags](https://github.com/ssoonmi/MiTube/wiki/Schema#category_tags)
 
 ## `users`
 | column name | data type | details |
@@ -73,6 +77,25 @@
 * `likeable_type` and `likeable_id` references polymorphic association
 * index on `user_id`
 * index on `[likeable_type, likeable_id, user_id], unique: true`
+## `tags`
+| column name | data type | details |
+|-------------|-----------|---------|
+|`id`|integer|not null, primary key|
+|`name`|string|not null|
+* index on `name`
+## `taggings`
+| column name | data type | details |
+|-------------|-----------|---------|
+|`id`|integer|not null, primary key|
+|`tag_id`|integer|not null, indexed, foreign key|
+|`taggable_type`|string|not null, indexed|
+|`taggable_id`|integer|not null, indexed, foreign key|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+* `tag_id` references `tags`
+* `taggable_type` and `taggable_id` references polymorphic association
+* index on `tag_id`
+* index on `[taggable_type, taggable_id, tag_id], unique: true`
 
 # Bonus Tables
 ## `subscriptions`
@@ -100,3 +123,18 @@
 * `user_id` references `users`
 * index on `video_id`
 * index on `user_id`
+## `categories`
+| column name | data type | details |
+|-------------|-----------|---------|
+|`id`|integer|not null, primary key|
+|`name`|string|not null|
+* index on `name`
+## `category_tags`
+| column name | data type | details |
+|-------------|-----------|---------|
+|`id`|integer|not null, primary key|
+|`video_id`|integer|not null, foreign key|
+|`category_id`|integer|not null, foreign key|
+* `video_id` references `videos`
+* `category_id` references `categories`
+* index on `[video_id, category_id], unique: true`
