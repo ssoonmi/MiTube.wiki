@@ -55,3 +55,5 @@ MiTube, a YouTube clone, is a video sharing application that allows users to pub
 * New Comment Notifications: Users can receive notifications when another user replies to their comment.
 
 * Categories: Videos can belong to a category, and users can search videos related to a category.
+
+* Night Mode: Users can turn on night mode which changes the background color to a dark color and font to a bright color.
