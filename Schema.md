@@ -33,6 +33,7 @@
 |`name`|string|not null, indexed, unique|
 |`description`|text|not null|
 |`user_id`|integer|not null, indexed, foreign key|
+|`splash_img_url`|string||
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 * `user_id` references `users`
