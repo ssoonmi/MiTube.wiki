@@ -26,6 +26,7 @@
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
+* `active_storage` relation: `icon` image
 ## `channels`
 | column name | data type | details |
 |-------------|-----------|---------|
@@ -33,27 +34,25 @@
 |`name`|string|not null, indexed, unique|
 |`description`|text|not null|
 |`user_id`|integer|not null, indexed, foreign key|
-|`splash_img_url`|string||
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 * `user_id` references `users`
 * index on `name, unique: true`
 * index on `user_id`
+* `active_storage` relations: `icon` image, `splash` image
 ## `videos`
 | column name | data type | details |
 |-------------|-----------|---------|
 |`id`|integer|not null, primary key|
 |`title`|string|not null|
 |`description`|text|not null|
-|`url`|string|indexed, not null, unique|
-|`thumbnail_url`|string|indexed, unique|
 |`channel_id`|integer|not null, indexed, foreign key|
+|`url`|string||
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 * `channel_id` references `channels`
-* index on `url, unique: true`
-* index on `thumbnail_url`
 * index on `channel_id`
+* `active_storage` relations: video `file`, `thumbnail` image
 ## `comments`
 | column name | data type | details |
 |-------------|-----------|---------|
