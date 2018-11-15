@@ -45,12 +45,14 @@
 |`id`|integer|not null, primary key|
 |`title`|string|not null|
 |`description`|text|not null|
-|`url`|string|indexed, unique|
+|`url`|string|indexed, not null, unique|
+|`thumbnail_url`|string|indexed, unique|
 |`channel_id`|integer|not null, indexed, foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 * `channel_id` references `channels`
 * index on `url, unique: true`
+* index on `thumbnail_url`
 * index on `channel_id`
 ## `comments`
 | column name | data type | details |
