@@ -64,6 +64,7 @@
 |`updated_at`|datetime|not null|
 * `user_id` references `users`
 * `video_id` references `videos`
+* index on `user_id`
 * index on `video_id`
 ## `likes`
 | column name | data type | details |
