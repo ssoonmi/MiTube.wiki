@@ -1,17 +1,17 @@
 # Database Schema
 ## Tables
-* [users](https://github.com/ssoonmi/MiTube/wiki/Schema#users)
-* [channels](https://github.com/ssoonmi/MiTube/wiki/Schema#channels)
-* [videos](https://github.com/ssoonmi/MiTube/wiki/Schema#videos)
-* [comments](https://github.com/ssoonmi/MiTube/wiki/Schema#comments)
-* [likes](https://github.com/ssoonmi/MiTube/wiki/Schema#likes)
-* [tags](https://github.com/ssoonmi/MiTube/wiki/Schema#tags)
-* [taggings](https://github.com/ssoonmi/MiTube/wiki/Schema#taggings)
+* [users](https://github.com/ssoonmi/MiTube/wiki/Database-Schema#users)
+* [channels](https://github.com/ssoonmi/MiTube/wiki/Database-Schema#channels)
+* [videos](https://github.com/ssoonmi/MiTube/wiki/Database-Schema#videos)
+* [comments](https://github.com/ssoonmi/MiTube/wiki/Database-Schema#comments)
+* [likes](https://github.com/ssoonmi/MiTube/wiki/Database-Schema#likes)
+* [tags](https://github.com/ssoonmi/MiTube/wiki/Database-Schema#tags)
+* [taggings](https://github.com/ssoonmi/MiTube/wiki/Database-Schema#taggings)
 ### Bonus Tables
-* [subscriptions](https://github.com/ssoonmi/MiTube/wiki/Schema#subscriptions)
-* [views](https://github.com/ssoonmi/MiTube/wiki/Schema#views)
-* [categories](https://github.com/ssoonmi/MiTube/wiki/Schema#categories)
-* [category_tags](https://github.com/ssoonmi/MiTube/wiki/Schema#category_tags)
+* [subscriptions](https://github.com/ssoonmi/MiTube/wiki/Database-Schema#subscriptions)
+* [views](https://github.com/ssoonmi/MiTube/wiki/Database-Schema#views)
+* [categories](https://github.com/ssoonmi/MiTube/wiki/Database-Schema#categories)
+* [category_tags](https://github.com/ssoonmi/MiTube/wiki/Database-Schema#category_tags)
 
 ## `users`
 | column name | data type | details |
