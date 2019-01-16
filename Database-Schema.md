@@ -47,7 +47,6 @@
 |`title`|string|not null|
 |`description`|text|not null|
 |`channel_id`|integer|not null, indexed, foreign key|
-|`url`|string||
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 * `channel_id` references `channels`
